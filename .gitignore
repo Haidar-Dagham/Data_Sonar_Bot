@@ -1,0 +1,29 @@
+# --- Secrets ---
+# Ignore the configuration file containing the Telegram token.
+config.py
+
+# --- Database ---
+# Ignore the SQLite database and its temporary files.
+*.db
+*.db-shm
+*.db-wal
+
+# --- Python ---
+# Ignore Python virtual environment folders.
+venv/
+.venv/
+
+# Ignore Python cache files and compiled files.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- System ---
+# Ignore crash dump files.
+core.*
+
+# --- IDEs ---
+# Ignore IDE-specific metadata folders.
+.idea/
+.vscode/
